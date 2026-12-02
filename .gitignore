@@ -1,5 +1,8 @@
 secrets.h
 build/
+!IoT/build/
+IoT/build/*
+!IoT/build/assets.bin
 
 # ---- Web NovaSport (Firebase) ----
 # Secrets — never commit
