@@ -1,8 +1,5 @@
 # secrets.h dibagikan sengaja (atas permintaan pemilik)
 # build/ dilacak agar bisa dibagikan
-!IoT/build/
-IoT/build/*
-!IoT/build/assets.bin
 
 # ---- Web NovaSport (Firebase) ----
 # Secrets — never commit
