@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "../..,../..,../..,../..,../..,../..,../..,../..,../..,../..,../../..,../../..,../../..,../../..,../../..,../../..,../../..,../../..,../../..,../../..",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32c6:CDCOnBoot=cdc,FlashSize=16M,PartitionScheme=custom",
+  "hardwareFolders": "/mnt/01DCAFA2D1032800/arduino15_shared/packages/esp32/hardware/esp32/3.3.11,/mnt/01DCAFA2D1032800/arduino15_shared/packages/esp32/hardware/esp32/3.3.11",
+  "otherLibrariesFolders": "/home/mrgengs/Arduino/libraries",
+  "sketchLocation": "/mnt/01DCAFA2D1032800/1oT/novasports/IoT/novasports_display"
+}

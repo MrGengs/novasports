@@ -1,5 +1,5 @@
-secrets.h
-build/
+# secrets.h dibagikan sengaja (atas permintaan pemilik)
+# build/ dilacak agar bisa dibagikan
 !IoT/build/
 IoT/build/*
 !IoT/build/assets.bin

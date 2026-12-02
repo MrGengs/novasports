@@ -1,0 +1,5 @@
+#define WIFI_SSID "novaband-id"
+#define WIFI_PASS "novaband_2026"
+#define CLOUD_EMAIL "esplilygo@novaband.com"
+#define CLOUD_PASS "lilygo6202"
+#define CLOUD_ROLE "esplilygo"
